@@ -1,0 +1,18 @@
+# Pizza Sales Analysis
+
+This project demonstrates a full **data analysis workflow** using **Microsoft SQL Server** and **Power BI** on a pizza sales dataset.  
+
+I started this project with prior experience in **MySQL**, which helped me quickly adapt to SQL Server syntax and workflow. Linking the database to Power BI allowed me to create dynamic, interactive dashboards.  
+
+## Project Highlights
+- **Data Cleaning & Transformation:** Prepared and structured data using SQL Server, applying lessons from MySQL.
+- **Analysis:** Explored sales trends, customer behavior, and product popularity.
+- **Visualization:** Built interactive Power BI dashboards connected to SQL Server.
+- **Learning Outcome:** Learned to transition SQL skills from MySQL to SQL Server and integrate with Power BI effectively.
+
+## Tools Used
+- Microsoft SQL Server
+- Power BI Desktop
+- MySQL (prior experience)
+- Excel (for minor data checks)
+
